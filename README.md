@@ -1,6 +1,6 @@
 ﻿# 📊 Veri Analiz & Stok Takip Paneli
 
-Bu proje, Python ve SQL kullanılarak geliştirilmiş, interaktif bir ERP analiz dashboard uygulamasıdır.
+Bu proje, Python ve SQL kullanılarak geliştirilmiş, interaktif bir veri analiz dashboard uygulamasıdır.
 
 ## 🚀 Özellikler
 - **SQL Entegrasyonu:** SQLite ile ilişkisel veritabanı yönetimi.
